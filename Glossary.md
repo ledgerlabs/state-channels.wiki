@@ -15,7 +15,7 @@ we say that a protocol or interaction is "fair" if there is no disadvantage to b
 a theoretical participant in a protocol or application who will never choose option "b" over option "a" if option "b" would result in a lower total gain (or higher total expenditure) of the economic units (and exchange rates, for example between computing cycles and assets) explicitly specified by the protocol description.  We strongly prefer this term to the frequently used term "economically rational actor", because we want to explicitly acknowledge the fact that incentives or preferences not described in the protocol itself can always change the local behaviours of "rational" actors.
 ***
 ####malicious adversary:####
-a theoretical participant in a protocol or application who will choose option or strategy "a" over option or strategy "b" if it increases the costs/harm or reduces the gains/benefit of another actor (usually a specifically designated one).
+a theoretical participant in a protocol or application who will choose option or strategy "a" over option or strategy "b" if it increases the costs/harm or reduces the gains/benefit of another actor (usually a specifically designated one).  Like the altruistic participant, an adversary's malice will typically be bounded by some maximum of costs the adversary is willing to incur, and such an adversary may be referred to as "boundedly malicious".
 ***
 ####preplay attack:####
 when a counterparty in a state channel tries to publish an outdated agreement to the on-chain adjudication mechanism
