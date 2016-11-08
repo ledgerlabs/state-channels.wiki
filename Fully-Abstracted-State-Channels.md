@@ -23,3 +23,15 @@ Here are the properties we would like in a generalised state channel design:
 
 
 ###Our approach
+
+We propose an abstraction that is hierarchical and versioned, allowing support for both subchannel parallelism and efficient revocation of abrogated state to eliminate DoS vectors.  Using a [Unanimous Consent](https://github.com/ledgerlabs/state-channels/wiki/Fully-Abstracted-State-Channel-Components#the-unanimous-consent-smart-contract) object as our primary on-chain contract, we rely extensively on [counterfactual instantiation](https://github.com/ledgerlabs/state-channels/wiki/Counterfactual-Terminology#counterfactual-instantiation) in order to minimise on chain operations.
+
+This abstraction is implemented in two primary bodies of code:  a set of blockchain smart contracts and a corpus of local client code that plays a specifically prescribed "correct strategy" over the set of (largely counterfactual) contracts.  The abstraction is modular and allows additional subchannel types to be created and added independently.  Subchannel modules likewise consist of one or more blockchain smart contracts and the locally runnable code that plays a prescribed correct strategy over the (primarily counterfactual) contracts.
+
+The architecture of blockchain contracts contained in our abstraction is summarised in the following diagram:
+
+*Insert diagram*
+
+For the sake of this description, code implementing network communications, routing, pathfinding, etc. in a larger state channel network such as Raiden will be considered out of scope.
+
+*To be completed*
