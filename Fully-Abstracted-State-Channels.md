@@ -32,6 +32,6 @@ The architecture of blockchain contracts contained in our abstraction is summari
 
 *Insert diagram*
 
-For the sake of this description, code implementing network communications, routing, pathfinding, etc. in a larger state channel network such as Raiden will be considered out of scope.
+Note that the scope of this abstraction does not intend to encompass the network communications, routing, pathfinding, etc. which would be involved in a larger state channel network such as Raiden.
 
 *To be completed*
