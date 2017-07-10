@@ -7,7 +7,7 @@ Although the idea for payment channels has been around since [at least 2011](htt
 
 This article is an overview of a generalised state channels approach developed at [Ledger Labs](https://ledgerlabs.com/) from 2015-2016.  The approach is partially implemented on Ethereum by the [Toy State Channels](https://github.com/ledgerlabs/toy-state-channels) project, although that project is not yet fully compliant with the finer details of this abstraction.  Where this wiki differs in its descriptions from the functionality expressed there, it will usually be the case that the wiki describes the preferred method or the more general approach.
 
-###Requirements and objectives
+### Requirements and objectives
 
 Here are the properties we would like in a generalised state channel design: 
 
@@ -22,7 +22,7 @@ Here are the properties we would like in a generalised state channel design:
 * On-chain component(s) can remain unchanged for year-like timescales
 
 
-###Our approach
+### Our approach
 
 We propose an abstraction that is hierarchical and versioned, allowing support for both subchannel parallelism and efficient revocation of abrogated state to eliminate DoS vectors.  Using a [Unanimous Consent](https://github.com/ledgerlabs/state-channels/wiki/Fully-Abstracted-State-Channel-Components#the-unanimous-consent-smart-contract) object as our primary on-chain contract, we rely extensively on [counterfactual instantiation](https://github.com/ledgerlabs/state-channels/wiki/Counterfactual-Terminology#counterfactual-instantiation) in order to minimise on chain operations.
 
