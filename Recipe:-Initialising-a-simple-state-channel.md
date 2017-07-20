@@ -2,11 +2,11 @@
 
 How to safely initialise a simple fully abstracted state channel with a single payment sub-channel contained inside of it (ignores some incentive compatibility requirements that would aid performance).
 
-####You will need:
+#### You will need:
 
 An [adjudicator](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/Adjudicator.sol) factory, a [nonce comparer](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/NonceCompareOp.sol), a [bulletin board](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/BulletinBoard.sol) to handle counterfactual addressing, a [call library](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/CallLib.sol) to handle insertion of addresses into counterfactual calls, and a set of participants A,B,.. who will participate in the channel.
 
-####Steps:
+#### Steps:
 
 1. Create [proxy](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/ECDSASignatureProxy.sol) contracts for A,B,...
 2. Create the [Unanimous Consent](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/UnanimousConsent.sol) contract, passing in the proxies from step 1 as the participants.
