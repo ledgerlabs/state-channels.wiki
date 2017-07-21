@@ -2,11 +2,11 @@
 
 How to sign off-chain consents that will allow any participant to create the desired contract if they need to.
 
-####You will need:
+#### You will need:
 
 The address for the [Unanimous Consent](https://github.com/ledgerlabs/toy-state-channels/blob/master/contracts/UnanimousConsent.sol) contract of the open state channel, a factory for the type of contract you want to counterfactually instantiate, and a unique counterfactual id to refer to the contract by.
 
-####Steps:
+#### Steps:
 
 1. Compose the action which the Unanimous Consent contract will use to instantiate the object. *needs more detail*
 2. Hash this action.
